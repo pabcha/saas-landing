@@ -1,0 +1,33 @@
+{
+  "name": "saas-landing-page",
+  "version": "1.0.0",
+  "description": "Modern SaaS landing page built with HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -c-1",
+    "build": "echo 'Static project - no build needed'",
+    "lint": "npm run lint:js && npm run lint:css && npm run lint:html",
+    "lint:js": "eslint js/**/*.js --fix",
+    "lint:css": "stylelint css/**/*.css --fix",
+    "lint:html": "htmlhint index.html",
+    "format": "prettier --write .",
+    "check": "prettier --check ."
+  },
+  "keywords": [
+    "saas",
+    "landing-page",
+    "web-design"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "htmlhint": "^1.7.1",
+    "http-server": "^14.1.1",
+    "prettier": "^3.6.2",
+    "stylelint": "^16.25.0",
+    "stylelint-config-standard": "^39.0.1"
+  }
+}
